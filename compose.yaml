@@ -1,0 +1,18 @@
+services:
+  trainer:
+    build: .
+    init: true
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${TRAINER_PORT:-3080}:3080"
+    volumes:
+      - trainer-data:/var/lib/hamradio
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3080/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+volumes:
+  trainer-data:

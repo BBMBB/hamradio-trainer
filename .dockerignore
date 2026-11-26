@@ -1,0 +1,15 @@
+**
+!Dockerfile
+!package.json
+!package-lock.json
+!src/
+!src/**
+!public/
+!public/**
+!scripts/
+!scripts/**
+!test/
+!test/**
+!data/
+!data/bnetza/
+!data/bnetza/**

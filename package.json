@@ -1,0 +1,19 @@
+{
+  "name": "hamradio-trainer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24 <25" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "import": "node scripts/import.js",
+    "backup": "node scripts/backup.js",
+    "build": "node scripts/build.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "katex": "0.19.1",
+    "ts-fsrs": "5.2.3"
+  }
+}

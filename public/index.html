@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>HamRadio Trainer</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/math/katex.min.css">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Zum Inhalt</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <a href="#overview" class="brand">
+        <img src="/mark.svg" width="36" height="36" alt="">
+        <span>HamRadio <b>Trainer</b></span>
+      </a>
+      <nav aria-label="Hauptnavigation" hidden>
+        <a href="#overview" data-page="overview"><span aria-hidden="true" class="nav-icon overview-icon"></span>Übersicht</a>
+        <a href="#learn" data-page="learn"><span aria-hidden="true" class="nav-icon learn-icon"></span>Lernen</a>
+        <a href="#exam" data-page="exam"><span aria-hidden="true" class="nav-icon exam-icon"></span>Prüfung</a>
+        <a href="#cards" data-page="cards"><span aria-hidden="true" class="nav-icon cards-icon"></span>Lernkarten</a>
+        <a href="#progress" data-page="progress"><span aria-hidden="true" class="nav-icon progress-icon"></span>Lernstand</a>
+        <a href="#aids" data-page="aids"><span aria-hidden="true" class="nav-icon aids-icon"></span>Hilfsmittel</a>
+      </nav>
+      <div class="sidebar-footer">
+        <span>Fragenkatalog</span>
+        <small id="catalog-edition">Bundesnetzagentur</small>
+        <a href="#sources" data-page="sources">Quellen und Lizenz</a>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="toolbar">
+        <span id="breadcrumb">Übersicht</span>
+        <div class="toolbar-controls">
+          <span id="exam-goal" hidden></span>
+          <button type="button" class="button subtle" id="theme" aria-pressed="false">Dunkel</button>
+        </div>
+      </header>
+      <main id="content" tabindex="-1">
+        <p role="status">Anwendung wird geladen …</p>
+        <noscript>Für die Lern- und Prüfungssitzungen wird JavaScript benötigt.</noscript>
+      </main>
+    </div>
+  </div>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <dialog id="confirmation">
+    <form method="dialog">
+      <h2>Prüfungsteil abgeben?</h2>
+      <p id="confirmation-message"></p>
+      <div class="actions">
+        <button class="button" value="cancel" autofocus>Weiter bearbeiten</button>
+        <button class="button primary" value="confirm">Abgeben</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="reset-confirmation" aria-labelledby="reset-title" aria-describedby="reset-explanation">
+    <form method="dialog">
+      <h2 id="reset-title">Lernstand vollständig zurücksetzen?</h2>
+      <p id="reset-explanation">Alle Lerneinheiten, Prüfungen, Antworten, Favoriten und Lernkarten-Wiederholungen werden unwiderruflich gelöscht. Dein Prüfungsziel bleibt bestehen.</p>
+      <div class="actions">
+        <button class="button" value="cancel" autofocus>Abbrechen</button>
+        <button class="button danger" value="confirm">Lernstand löschen</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
